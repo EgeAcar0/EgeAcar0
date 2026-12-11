@@ -65,9 +65,9 @@ Ollama + ESP8266 + Windows API arasında çalışan, ses ile komut alan yerel AI
 ---
 
 ## 📬 İletişim
-- 📧 **Mail:** egeacar@egoez.me
+- 📧 **Mail:** iletisim@egeacar.tr
 - 💼 **LinkedIn:** linkedin.com/in/ege-acar-891394279  
-- 🌐 **Website:** egoez.me  
+- 🌐 **Website:** egeacar.tr
 
 ---
 
